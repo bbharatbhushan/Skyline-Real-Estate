@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Real Estate Agent",
+  "description": "Bespoke 3D luxury real estate brokerage showcasing iconic Dubai penthouses, beachfront villas, and architectural residences in emerald and gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

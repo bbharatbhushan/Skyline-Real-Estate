@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --bg-plain: #020806;
+    --surface-card: #07130E;
+    --border-hairline: rgba(212, 175, 55, 0.16);
+    --emerald-accent: #10B981;
+    --gold-accent: #D4AF37;
+    --gold-bright: #F5E1A4;
+  }
+
+  html {
+    background-color: var(--bg-plain);
+    color: #F4F6F4;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-plain);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-gold-metallic {
+  background: linear-gradient(135deg, #F9ECC2 0%, #D4AF37 48%, #9C741A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-emerald-gold {
+  background: linear-gradient(120deg, #6EE7B7 0%, #D4AF37 55%, #F9ECC2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.perspective-3d {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Custom sleek dark emerald scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020806;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #065F46 0%, #9A7420 100%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #10B981 0%, #D4AF37 100%);
+}
+
+@keyframes logo-shine-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  45%,
+  100% {
+    transform: translateX(180%) skewX(-22deg);
+  }
+}
+
+.logo-shine-bar {
+  animation: logo-shine-sweep 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .logo-shine-bar {
+    animation: none;
+    opacity: 0;
+  }
+}
